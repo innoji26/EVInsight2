@@ -1,0 +1,59 @@
+<com.facebook.shimmer.ShimmerFrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shimmerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:shimmer_auto_start="true"
+    app:shimmer_duration="900">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivImageSocket"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/darker_gray"
+            app:shapeAppearanceOverlay="@style/RoundedImage"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSocketType"
+            android:layout_width="120dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="16dp"
+            android:background="@android:color/darker_gray"
+            app:layout_constraintBottom_toTopOf="@+id/tvPower"
+            app:layout_constraintStart_toEndOf="@+id/ivImageSocket"
+            app:layout_constraintTop_toTopOf="@+id/ivImageSocket" />
+
+        <TextView
+            android:id="@+id/tvPower"
+            android:layout_width="120dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="16dp"
+            android:background="@android:color/darker_gray"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ivImageSocket"
+            app:layout_constraintTop_toTopOf="@+id/ivImageSocket" />
+
+        <TextView
+            android:id="@+id/tvChargingType"
+            android:layout_width="120dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="16dp"
+            android:background="@android:color/darker_gray"
+            app:layout_constraintBottom_toBottomOf="@+id/ivImageSocket"
+            app:layout_constraintStart_toEndOf="@+id/ivImageSocket"
+            app:layout_constraintTop_toBottomOf="@+id/tvPower" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.facebook.shimmer.ShimmerFrameLayout>
